@@ -1,0 +1,74 @@
+{
+  "canvas": {
+    "width": 576,
+    "height": 1024
+  },
+  "mouth": {
+    "x": 275,
+    "y": 215,
+    "width": 64,
+    "height": 44,
+    "visemes": [
+      "X",
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F",
+      "G",
+      "H"
+    ]
+  },
+  "eyes": {
+    "x": 238,
+    "y": 166,
+    "width": 130,
+    "height": 58,
+    "modes": [
+      "open",
+      "half",
+      "closed",
+      "happy"
+    ]
+  },
+  "anchors": {
+    "headPivot": {
+      "x": 308,
+      "y": 272
+    },
+    "flashcard": {
+      "centerX": 313,
+      "centerY": 403,
+      "width": 72,
+      "height": 64,
+      "rotationDeg": -6.5
+    },
+    "openPalm": {
+      "x": 100,
+      "y": 290
+    }
+  },
+  "skinColors": {
+    "left_upper": [
+      160,
+      87,
+      50
+    ],
+    "left_lower": [
+      170,
+      92,
+      55
+    ],
+    "right_upper": [
+      224,
+      153,
+      107
+    ],
+    "right_lower": [
+      216,
+      141,
+      95
+    ]
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "episodes": [
+    {
+      "id": "ep01-aisatsu",
+      "file": "episodes/ep01-aisatsu.json",
+      "title": "3 Salam Dasar Jepang (Aisatsu)",
+      "topic": "Aisatsu: Ohayou, Konnichiwa, Konbanwa",
+      "status": "rendered"
+    }
+  ],
+  "updatedAt": "2026-12-16T00:52:19.407Z"
+}

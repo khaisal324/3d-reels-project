@@ -1,0 +1,48 @@
+{
+  "runId": "render-ep01-aisatsu-1797382339",
+  "stage": "render_reel",
+  "episodeId": "ep01-aisatsu",
+  "status": "success",
+  "timestamp": "2026-12-16T00:52:19.387Z",
+  "elapsedSec": 116.81,
+  "totalDurationSec": 30.922,
+  "totalFrames": 930,
+  "videoSizeMB": 4.43,
+  "scenes": [
+    {
+      "id": "scene_01_hook",
+      "title": "Hook — Aisatsu",
+      "cacheStatus": "CACHED",
+      "duration": 4.304,
+      "renderMs": 1
+    },
+    {
+      "id": "scene_02_ohayou",
+      "title": "Ohayou (Pagi)",
+      "cacheStatus": "CACHED",
+      "duration": 6.924,
+      "renderMs": 0
+    },
+    {
+      "id": "scene_03_konnichiwa",
+      "title": "Konnichiwa (Siang)",
+      "cacheStatus": "CACHED",
+      "duration": 7.142,
+      "renderMs": 0
+    },
+    {
+      "id": "scene_04_konbanwa",
+      "title": "Konbanwa (Malam)",
+      "cacheStatus": "CACHED",
+      "duration": 7.032,
+      "renderMs": 0
+    },
+    {
+      "id": "scene_05_outro",
+      "title": "Penutup — Mata ne!",
+      "cacheStatus": "REBUILT",
+      "duration": 5.52,
+      "renderMs": 111052
+    }
+  ]
+}

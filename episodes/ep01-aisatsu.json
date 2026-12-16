@@ -1,0 +1,161 @@
+{
+  "id": "ep01-aisatsu",
+  "title": "3 Salam Dasar Jepang (Aisatsu)",
+  "topic": "Aisatsu: Ohayou, Konnichiwa, Konbanwa",
+  "status": "rendered",
+  "approval": {
+    "scriptApproved": true,
+    "previewApproved": true,
+    "approvedAt": "2026-12-16T00:21:00Z"
+  },
+  "settings": {
+    "fps": 30,
+    "width": 1080,
+    "height": 1920,
+    "voices": {
+      "id": "id-ID-GadisNeural",
+      "ja": "ja-JP-NanamiNeural"
+    },
+    "bgm": {
+      "enabled": true,
+      "volume": 0.12
+    }
+  },
+  "scenes": [
+    {
+      "id": "scene_01_hook",
+      "title": "Hook — Aisatsu",
+      "mood": "studio",
+      "expression": "happy",
+      "flashcard": {
+        "front": "あいさつ",
+        "romaji": "Aisatsu",
+        "back": "Salam Dasar Jepang",
+        "badge": "BELAJAR JEPANG 🇯🇵"
+      },
+      "segments": [
+        {
+          "lang": "id",
+          "text": "Yuk hafalin tiga salam wajib di Jepang dalam dua puluh detik!",
+          "rate": "+6%"
+        }
+      ],
+      "visualNote": "Maskot menyapa ceria (mata ^_^), kartu 3D 'あいさつ' masuk berputar di atas tangan kanan, kelopak sakura 3D lembut."
+    },
+    {
+      "id": "scene_02_ohayou",
+      "title": "Ohayou (Pagi)",
+      "mood": "morning",
+      "expression": "happy",
+      "flashcard": {
+        "front": "おはよう",
+        "romaji": "Ohayou",
+        "back": "Selamat Pagi",
+        "badge": "PAGI HARI ☀️"
+      },
+      "segments": [
+        {
+          "lang": "id",
+          "text": "Pertama, untuk pagi hari, ucapkan",
+          "rate": "+5%"
+        },
+        {
+          "lang": "ja",
+          "text": "おはよう！",
+          "rate": "-5%"
+        },
+        {
+          "lang": "id",
+          "text": "Artinya selamat pagi!",
+          "rate": "+5%"
+        }
+      ],
+      "visualNote": "Latar Three.js berubah hangat keemasan (suasana pagi). Kartu 3D flip dari 'おはよう' ke 'Selamat Pagi', teks 'おはよう' juga tampil di kartu tangan kiri."
+    },
+    {
+      "id": "scene_03_konnichiwa",
+      "title": "Konnichiwa (Siang)",
+      "mood": "day",
+      "expression": "open",
+      "flashcard": {
+        "front": "こんにちは",
+        "romaji": "Konnichiwa",
+        "back": "Halo / Selamat Siang",
+        "badge": "SIANG HARI 🌤️"
+      },
+      "segments": [
+        {
+          "lang": "id",
+          "text": "Kedua, kalau siang hari, bilang",
+          "rate": "+5%"
+        },
+        {
+          "lang": "ja",
+          "text": "こんにちは！",
+          "rate": "-5%"
+        },
+        {
+          "lang": "id",
+          "text": "Bisa juga untuk menyapa halo.",
+          "rate": "+5%"
+        }
+      ],
+      "visualNote": "Latar Three.js biru cerah siang hari. Kartu 3D menampilkan 'こんにちは' + Romaji + arti, maskot mengangguk sinkron dengan suara."
+    },
+    {
+      "id": "scene_04_konbanwa",
+      "title": "Konbanwa (Malam)",
+      "mood": "evening",
+      "expression": "open",
+      "flashcard": {
+        "front": "こんばんは",
+        "romaji": "Konbanwa",
+        "back": "Selamat Malam",
+        "badge": "MALAM HARI 🌙"
+      },
+      "segments": [
+        {
+          "lang": "id",
+          "text": "Ketiga, saat malam hari, ucapkan",
+          "rate": "+5%"
+        },
+        {
+          "lang": "ja",
+          "text": "こんばんは！",
+          "rate": "-5%"
+        },
+        {
+          "lang": "id",
+          "text": "Artinya selamat malam!",
+          "rate": "+5%"
+        }
+      ],
+      "visualNote": "Latar Three.js berubah ke biru malam hangat dengan partikel bintang 3D lembut. Kartu 3D menampilkan 'こんばんは'."
+    },
+    {
+      "id": "scene_05_outro",
+      "title": "Penutup — Mata ne!",
+      "mood": "studio",
+      "expression": "happy",
+      "flashcard": {
+        "front": "またね！",
+        "romaji": "Mata ne!",
+        "back": "Sampai Jumpa!",
+        "badge": "COBA KOMEN 👇"
+      },
+      "segments": [
+        {
+          "lang": "id",
+          "text": "Gampang kan? Coba tulis salam sekarang di kolom komentar!",
+          "rate": "+6%"
+        },
+        {
+          "lang": "ja",
+          "text": "またね！",
+          "rate": "-5%"
+        }
+      ],
+      "visualNote": "Ringkasan singkat 3 salam (Ohayou · Konnichiwa · Konbanwa) + maskot tersenyum mata ^_^ melambaikan salam penutup."
+    }
+  ]
+}

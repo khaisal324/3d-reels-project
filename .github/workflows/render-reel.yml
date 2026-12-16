@@ -1,0 +1,78 @@
+name: Gate 2 — Render Final 3D Reels MP4
+
+on:
+  workflow_dispatch:
+    inputs:
+      episode_id:
+        description: 'Episode ID (e.g. ep01-aisatsu)'
+        required: true
+        default: 'ep01-aisatsu'
+
+permissions:
+  contents: write
+
+jobs:
+  render-reel:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Python & Node
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+
+      - name: Cache Per-Scene Audio, Video Segments & Rhubarb
+        uses: actions/cache@v4
+        with:
+          path: |
+            .cache/episodes
+            .cache/render
+            .tools/rhubarb
+          key: reels-render-${{ inputs.episode_id }}-${{ hashFiles('episodes/*.json', 'src/engine/**') }}
+          restore-keys: |
+            reels-render-${{ inputs.episode_id }}-
+            reels-render-
+
+      - name: Install System Fonts, FFmpeg, Python & Node deps
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg fonts-noto-cjk unzip
+          pip install -q edge-tts numpy scipy pillow
+          npm ci --no-audit --no-fund
+          if [ ! -x .tools/rhubarb/rhubarb ]; then
+            mkdir -p .tools/rhubarb
+            curl -sSL "https://github.com/DanielSWolf/rhubarb-lip-sync/releases/download/v1.14.0/Rhubarb-Lip-Sync-1.14.0-Linux.zip" -o /tmp/rhubarb.zip
+            unzip -qo /tmp/rhubarb.zip -d /tmp/rhubarb_ext
+            cp -r /tmp/rhubarb_ext/Rhubarb-Lip-Sync-1.14.0-Linux/* .tools/rhubarb/
+            chmod +x .tools/rhubarb/rhubarb
+          fi
+
+      - name: Build Render Bundle
+        run: npm run build
+
+      - name: Run Orchestrator (Assets Check + Per-Scene Cached Render)
+        env:
+          RHUBARB_BIN: ${{ github.workspace }}/.tools/rhubarb/rhubarb
+        run: |
+          node scripts/orchestrate.mjs --stage=all "episodes/${{ inputs.episode_id }}.json"
+
+      - name: Upload MP4 Artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: ${{ inputs.episode_id }}-reels-mp4
+          path: public/data/episodes/${{ inputs.episode_id }}/final.mp4
+
+      - name: Commit final MP4 & logs to main
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add episodes/ public/data/
+          if ! git diff --cached --quiet; then
+            git commit -m "Gate 2 Rendered MP4: ${{ inputs.episode_id }}"
+            git push
+          fi
