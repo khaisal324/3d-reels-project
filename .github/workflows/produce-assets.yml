@@ -49,7 +49,7 @@ jobs:
             chmod +x .tools/rhubarb/rhubarb
           fi
 
-      - name: Run Orchestrator (Stage 1: Assets + Per-Scene Cache)
+      - name: Run Orchestrator (Stage 1 - Assets and Per-Scene Cache)
         env:
           RHUBARB_BIN: ${{ github.workspace }}/.tools/rhubarb/rhubarb
         run: |
